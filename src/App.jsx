@@ -32,7 +32,7 @@ const projects = [
     demoLabel: "Recorded Video"
   },
   {
-    title: "Mental Health Detection using Deep Learning",
+    title: "Mental Health Detection chatbot using Deep Learning",
     image: "/mental health.png",
     problem: "Mental health conditions can be difficult to identify early.",
     solution: "A deep learning NLP platform that analyzes text input and provides a real-time assessment.",
